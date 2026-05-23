@@ -12,7 +12,7 @@ body{
     color: #333;
     line-height: 1.6;
 
-    padding-top: 70px;
+    padding-top: 0px;
 }
 
 /* NAVBAR */
@@ -26,11 +26,8 @@ body{
 
     padding: 15px 50px;
 
-    position: fixed;
+    position: sticky;
     top: 0;
-    left: 0;
-
-    width: 100%;
 
     z-index: 1000;
 }
@@ -485,38 +482,55 @@ footer{
 
 @media(max-width: 768px){
 
-    .profile-box{
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .profile-image img{
-        width: 200px;
-        height: 200px;
-    }
-
-}
-
-/* RESPONSIVE */
-@media(max-width: 768px){
+    /* NAVBAR */
 
     .navbar{
         flex-direction: column;
+
+        padding: 15px 20px;
+    }
+
+    .logo h1{
+        font-size: 22px;
+
+        margin-bottom: 15px;
     }
 
     .nav-links{
-        margin-top: 15px;
-        flex-direction: column;
-        text-align: center;
+        display: flex;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 10px;
     }
 
-    .nav-links li{
-        margin: 10px 0;
+    .nav-links a{
+        font-size: 14px;
     }
+
+    .nav-links span{
+        display: none;
+    }
+
+    /* HERO TEXT */
 
     .hero-content h2{
-        font-size: 35px;
+        font-size: 30px;
     }
+
+    .hero-content p{
+        font-size: 16px;
+    }
+
+    /* FEATURED CARDS */
+
+    .card-container{
+        grid-template-columns: 1fr;
+    }
+
+    /* LITERARY WORKS */
 
     .literary-work{
         flex-direction: column;
@@ -524,6 +538,19 @@ footer{
 
     .work-image img{
         width: 100%;
+    }
+
+    /* PROFILE */
+
+    .profile-box{
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+    .profile-image img{
+        width: 180px;
+        height: 180px;
     }
 
 }
